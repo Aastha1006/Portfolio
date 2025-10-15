@@ -1,0 +1,404 @@
+/* ================================================= */
+/* --- 0. Reset and Global Styles (Applies to ALL pages) --- */
+/* ================================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #ffffff;
+    color: #202124;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: #5f6368; 
+    text-decoration: none;
+    font-size: 13px;
+    padding: 5px 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Google Logo Colors (used for 'Portfolio') */
+.p-blue, .t-blue, .l-blue { color: #4285f4; }
+.o-red, .o2-red { color: #ea4335; }
+.r-yellow, .i-yellow { color: #fbbc05; }
+.f-green, .o3-green { color: #34a853; }
+
+.profile-icon {
+    background-color: #4285f4; 
+    color: #ffffff;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ================================================= */
+/* --- 1. HOME PAGE STYLES (index.html) --- */
+/* (Unchanged from previous correct version) */
+/* ================================================= */
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.utility-links-left {
+    display: flex;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.main-content {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+    padding-bottom: 100px;
+}
+
+.logo-text {
+    font-size: 70px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+#search-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-bar-container {
+    display: flex;
+    align-items: center;
+    width: 582px; 
+    height: 46px;
+    border: 1px solid #dfe1e5; 
+    border-radius: 24px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.08); 
+    transition: box-shadow 0.3s;
+}
+
+.search-bar-container:hover {
+    box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.12);
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    height: 100%;
+    font-size: 16px;
+    background: transparent;
+    color: #202124;
+}
+
+.icon {
+    padding: 0 10px;
+    color: #9aa0a6;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.search-buttons {
+    margin-top: 25px;
+}
+
+.search-btn, .lucky-btn {
+    background-color: #f8f9fa; 
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 10px 15px;
+    margin: 0 6px;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-text {
+    color: #70757a;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+
+/* ================================================= */
+/* --- 2. RESULTS PAGE STYLES (results.html) --- */
+/* (Crucial Alignment Fixes Included Here) */
+/* ================================================= */
+
+.top-header-results {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ebebeb; 
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+}
+
+.search-bar-row {
+    display: flex;
+    align-items: center;
+    padding: 8px 30px;
+    margin-top:15px;
+}
+
+.logo-text-small {
+    font-size: 24px;
+    font-weight: 500;
+    margin-right: 25px;
+}
+
+.search-form-small {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+}
+
+.search-bar-container-small {
+    display: flex;
+    align-items: center;
+    width: 500px; 
+    height: 44px;
+    border: 1px solid #dfe1e5; 
+    border-radius: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08); 
+    margin-left: 10px;
+}
+
+.search-input-small {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    height: 100%;
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+.search-btn-small {
+    border: none;
+    background: transparent;
+    color: #4285f4;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+
+/* --- ALIGNMENT FIX START --- */
+/* Set a consistent content container width and center it */
+.results-content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tabs: Now aligned relative to the centered wrapper */
+.nav-tabs-results {
+    display: flex;
+    /* Use the wrapper's max-width and margin: auto */
+    max-width: 1200px; 
+    margin: 0 30px;
+    padding-bottom: 5px;
+    padding-top: 15px;
+    /* Pushes content right to align with the results start point */
+    padding-left: 3px; 
+    border-bottom: 1px solid #f2f2f2;
+   
+    
+}
+
+.nav-tabs-results .tab {
+    padding: 0 15px 10px 0;
+    font-size: 14px;
+    color: #5f6368;
+}
+
+.nav-tabs-results .active {
+    color: #1a0dab;
+    font-weight: 500;
+    border-bottom: 3px solid #4285f4;
+}
+
+.result-stats {
+    font-size: 12px;
+    color: #70757a;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+/* MAIN CONTENT LAYOUT: Now using the same max-width and centering as tabs */
+#main-results {
+    display: flex;
+    min-height: 100vh;
+    max-width: 1200px;
+    margin: 0 30px;
+    padding-top: 20px;
+    /* This padding is the crucial horizontal alignment for the content */
+   padding-left: 0px;
+   justify-content: space-between;
+}
+/* --- ALIGNMENT FIX END --- */
+
+
+.left-column {
+    flex-grow: 1;
+    max-width: 650px;
+    padding-right: 40px;
+}
+
+.right-column {
+    max-width: 200px 10px;
+   padding-top:30px;
+    position: fixed;
+    padding-left: 900px;
+    padding-right: 40px;
+}
+
+/* Single Result Block Styles */
+.search-result-block {
+    margin-bottom: 5px;
+ 
+}
+
+.url {
+    color: #006621;
+    font-size: 14px;
+}
+
+.title-link a {
+    color: #1a0dab;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.snippet {
+    color: #4d5156;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Knowledge Panel Styles */
+.knowledge-panel {
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+    padding: 30px;
+    background-color: #f8f9fa; 
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28); 
+    line-height: 26px;
+    width: 400px;
+  
+}
+
+.profile-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: fill;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.knowledge-panel h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.knowledge-panel .title {
+    color: #5f6368;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #dadce0;
+    padding-bottom: 15px;
+}
+
+.knowledge-panel ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.contact-link {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background-color: #4285f4;
+    color: white;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* ================================================= */
+/* --- 3. FOOTER STYLES (Applies to ALL pages) --- */
+/* ================================================= */
+
+.footer {
+    border-top: 1px solid #dadce0; 
+    background-color: #f2f2f2; 
+    padding: 15px 0;
+    font-size: 13px;
+    color: #70757a;
+    width: 100%;
+    margin-top: auto; 
+}
+
+.footer-region {
+    padding: 0 40px 10px 40px;
+    border-bottom: 1px solid #dadce0;
+    margin-bottom: 8px;
+}
+
+.footer-links-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+/* Styling for the main content blocks in the left column */
+.portfolio-section {
+    /* Adds vertical space between sections like 'About Me' and 'Projects' */
+    margin-bottom: 50px; 
+}
+
+.portfolio-section h2 {
+    /* Style the section headings to stand out, like a main search result */
+    color: #555; /* A dark gray color */
+    font-size: 24px;
+    font-weight: normal; /* Use a normal weight for a cleaner look */
+    margin-bottom: 20px; 
+    border-bottom: 1px solid #eee; /* Adds a light line below the heading */
+    padding-bottom: 5px;
+}
+
+/* Ensure project titles inside the section are still prominent */
+.portfolio-section .search-result-block h3 {
+    font-size: 20px; /* Keep the project titles distinct but slightly smaller than the main section header */
+    margin-top: 5px;
+}
+
+/* Reduce vertical space for result blocks that contain lists (like skills) */
+.portfolio-section .search-result-block {
+    margin-bottom: 25px; /* Keeps the standard result block spacing */
+}
